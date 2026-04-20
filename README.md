@@ -85,8 +85,6 @@ Validation on all three fields — empty name, invalid date format, invalid diff
 
 ---
 
-## Current Stage
-
 ### Stage 2 — FastAPI
 
 Convert CLI functions into REST API endpoints.
@@ -101,11 +99,13 @@ GET    /hikes/stats/{year} yearly stats
 
 Pydantic models for request/response validation. Auto-generated docs at `/docs`.
 
-## Upcoming Stages
+## Current Stage
 
 ### Stage 3 — PostgreSQL
 
 Replace CSV with a real PostgreSQL database. Raw SQL with psycopg2 first, then SQLAlchemy ORM, then Alembic for migrations.
+
+## Upcoming Stages
 
 ### Stage 4 — Docker
 
