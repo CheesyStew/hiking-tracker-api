@@ -1,29 +1,29 @@
-Name,Date,Difficulty
-ramadevarabetta (ramanagar),20251108,easy
-mullayanagiri,20180520,easy
-baba budangiri,20180519,moderate
-kemmangundi,20180519,easy
-savandurga,20190619,hard
-gudibande,20200920,easy
-edakallu caves,20230617,easy
-tadiandamol,20230917,moderate
-kumaraparvatha,20231228,hard
-galigudda,20240127,easy
-makalidurga,20251001,moderate
-avalabetta,20251012,easy
-nandibetta,20251012,easy
-devarayanadurga,20251019,easy
-chennarayanadurga,20251019,moderate
-hutridurga,20251025,easy
-kunagalubetta,20251025,easy
-bolaarekallu,20251102,easy
-ramadevarabetta (tumkur),20251108,moderate
-kudremukha,20251115,hard
-gangadikal,20251116,easy
-chamundibetta,20251122,easy
-bananthimaribetta,20260104,easy
-kuntibetta,20260131,moderate
-minchakallubetta,20260207,easy
-bheemanakindi,20260214,moderate
-kabbaladurga,20260322,moderate
-huliyurdurga,20260405,moderate
+hike_id,name,date,difficulty
+1,ramadevarabetta (ramanagar),20251108,easy
+2,mullayanagiri,20180520,easy
+3,baba budangiri,20180519,moderate
+4,kemmangundi,20180519,easy
+5,savandurga,20190619,hard
+6,gudibande,20200920,easy
+7,edakallu caves,20230617,easy
+8,tadiandamol,20230917,moderate
+9,kumaraparvatha,20231228,hard
+10,galigudda,20240127,easy
+11,makalidurga,20251001,moderate
+12,avalabetta,20251012,easy
+13,nandibetta,20251012,easy
+14,devarayanadurga,20251019,easy
+15,chennarayanadurga,20251019,moderate
+16,hutridurga,20251025,easy
+17,kunagalubetta,20251025,easy
+18,bolaarekallu,20251102,easy
+19,ramadevarabetta (tumkur),20251108,moderate
+20,kudremukha,20251115,hard
+21,gangadikal,20251116,easy
+22,chamundibetta,20251122,easy
+23,bananthimaribetta,20260104,easy
+24,kuntibetta,20260131,moderate
+25,minchakallubetta,20260207,easy
+26,bheemanakindi,20260214,moderate
+27,kabbaladurga,20260322,moderate
+28,huliyurdurga,20260405,moderate
