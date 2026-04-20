@@ -23,7 +23,9 @@ Each stage is developed on its own branch and merged into `main` with the branch
 
 ---
 
-## Current Stage — Stage 1: Python CLI
+## Previous Stages
+
+### Stage 1: Python CLI
 
 A command-line application to log, update, delete and analyse hikes. Built using core Python only — no frameworks, no database.
 
@@ -83,7 +85,7 @@ Validation on all three fields — empty name, invalid date format, invalid diff
 
 ---
 
-## Upcoming Stages
+## Current Stage
 
 ### Stage 2 — FastAPI
 
@@ -98,6 +100,8 @@ GET    /hikes/stats/{year} yearly stats
 ```
 
 Pydantic models for request/response validation. Auto-generated docs at `/docs`.
+
+## Upcoming Stages
 
 ### Stage 3 — PostgreSQL
 
